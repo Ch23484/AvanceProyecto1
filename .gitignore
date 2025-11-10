@@ -1,0 +1,7 @@
+nbproject/
+build/
+dist/
+*.class
+*.jar
+*.log
+build.xml
